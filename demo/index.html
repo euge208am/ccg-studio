@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCG Studio · Demo</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div id="demo-bar"><span><b>Demo · work in progress.</b> AI replies are simulated, data stays in your browser, photos are stock. Interface in Spanish.</span><span><button type="button" id="demo-reset">Reset demo</button> <a href="../">← Back</a></span></div>
+<header>
+  <a class="marca" href="#calendario" aria-label="CCG Studio, ir al calendario"><img src="assets/iso-c.svg" alt=""><span class="lab">Studio</span></a>
+  <nav aria-label="Secciones">
+    <a href="#calendario" data-r="calendario">Calendario</a>
+    <a href="#material" data-r="material">Material</a>
+    <a href="#generar" data-r="generar">Generar</a>
+    <a href="#reels" data-r="reels">Reels</a>
+  </nav>
+  <span class="sp"></span>
+  <span class="estado-guardado" id="estado-guardado" role="status" aria-live="polite"></span>
+  <div class="usuario"><button type="button" class="quien" id="quien" aria-haspopup="true" aria-expanded="false"></button><div class="menu-u" id="menu-u" hidden><a href="#base" data-r="base">Ajustes</a></div></div>
+</header>
+<main id="vista" tabindex="-1"><p class="cargando">Cargando…</p></main>
+<div id="avisos" aria-live="polite"></div>
+<script src="dev-shim.js"></script>
+<script src="lib/html-to-image.min.js"></script>
+<script src="js/util.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/estrategia.js"></script>
+<script src="js/ia.js"></script>
+<script src="js/calendario.js"></script>
+<script src="js/material.js"></script>
+<script src="js/base.js"></script>
+<script src="js/pieza.js"></script>
+<script src="js/exportar.js"></script>
+<script src="js/lienzo.js"></script>
+<script src="js/paneles.js"></script>
+<script src="js/bajar.js"></script>
+<script src="js/generar.js"></script>
+<script src="js/verfeed.js"></script>
+<script src="js/reelmotor.js"></script>
+<script src="js/reels.js"></script>
+<script src="js/ejemplos.js"></script>
+<script src="js/pruebas.js"></script>
+<script src="demo-seed.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
